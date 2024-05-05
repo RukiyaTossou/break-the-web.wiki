@@ -1,3 +1,5 @@
+# Performance test
+
 **Performance test & Internet snelheid**
 
 ![image](https://github.com/RukiyaTossou/break-the-web/assets/114156045/67228125-3d0e-4b2c-8a40-3b016507ad51)
@@ -19,3 +21,10 @@ Onderzoek of een website het nog goed doet als er geen kleur kan worden getoond,
 
 ![image](https://github.com/RukiyaTossou/break-the-web/assets/114156045/ccfebd74-029c-43bf-b1b3-027c75867b05)
 ![image](https://github.com/RukiyaTossou/break-the-web/assets/114156045/12939c04-c832-458c-8511-8065eba04111)
+
+# PE images test 
+Ik heb de Lighthouse test gedaan op een pagina die afbeeldingen heeft.  Uit de test blijk dat de resolutie van sommige afbeeldingen te laag zijn. 
+
+
+![image](https://github.com/RukiyaTossou/break-the-web/assets/114156045/817344f1-2f71-4bf1-a280-84e05b8de120)
+
