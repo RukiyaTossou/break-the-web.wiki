@@ -11,6 +11,7 @@
 ![image](https://github.com/RukiyaTossou/break-the-web/assets/114156045/8f11b7ab-0d1d-431e-bfcf-3a14f447b0d0)
 
 performance test van mijn leertaak
+De performance van mijn leertaak is niet heel goed. Dit komt doordat het laden van de images langzaam gaan.  Ik heb ook veel css bestanden , daar kan het ook aan liggen.
 ![image](https://github.com/RukiyaTossou/break-the-web/assets/114156045/3faf4316-f444-4fe1-b98a-50260cb701fd)
 
 
