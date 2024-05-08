@@ -1,6 +1,7 @@
 # Performance test
 
 **Performance test & Internet snelheid**
+
 De dekamarkt website was erg langzaam en had een lage performance bij de mobile versie. De website heeft meerdere layout shifts en laad js dat niet gebruikt. 
 
 ![image](https://github.com/RukiyaTossou/break-the-web/assets/114156045/67228125-3d0e-4b2c-8a40-3b016507ad51)
