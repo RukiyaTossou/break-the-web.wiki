@@ -10,6 +10,9 @@
 ![image](https://github.com/RukiyaTossou/break-the-web/assets/114156045/fefc243e-3b97-4e00-9967-ab5e65d7d202)
 ![image](https://github.com/RukiyaTossou/break-the-web/assets/114156045/8f11b7ab-0d1d-431e-bfcf-3a14f447b0d0)
 
+performance test van mijn leertaak
+![image](https://github.com/RukiyaTossou/break-the-web/assets/114156045/3faf4316-f444-4fe1-b98a-50260cb701fd)
+
 
 
 **JavaScript**
