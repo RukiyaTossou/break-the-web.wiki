@@ -4,6 +4,7 @@
 
 De dekamarkt website was erg langzaam en had een lage performance bij de mobile versie. De website heeft meerdere layout shifts en laad js dat niet gebruikt. 
 
+Desktop
 ![image](https://github.com/RukiyaTossou/break-the-web/assets/114156045/67228125-3d0e-4b2c-8a40-3b016507ad51)
 ![image](https://github.com/RukiyaTossou/break-the-web/assets/114156045/40426cda-4659-4f39-9546-3c8a88148ce6)
 ![image](https://github.com/RukiyaTossou/break-the-web/assets/114156045/60fcb2df-ffb4-478a-8549-20427058946f)
